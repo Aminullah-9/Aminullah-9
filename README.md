@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Amin Ullah</h1>
-<h3 align="center">AA passionate Database developer from Pakistan</h3>
+<h3 align="center">A passionate Database developer from Pakistan</h3>
 
 - 🌱 I’m currently learning **Asp.Net**
 
